@@ -56,10 +56,11 @@
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "phpstan/extension-installer": true,
             "php-http/discovery": true,
+            "symfony/runtime": true,
             "tbachert/spi": false
         },
         "platform": {
-            "php": "8.3"
+            "php": "8.4"
         },
         "preferred-install": {
             "*": "dist"
